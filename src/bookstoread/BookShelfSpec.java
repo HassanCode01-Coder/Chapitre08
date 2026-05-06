@@ -21,5 +21,5 @@ public class BookShelfSpec {
         shelf.add("Code Complete");
         List<String> books = shelf.books();
         assertEquals(2, books.size(), () -> "BookShelf should have two books.");
+    };
     }
-}
